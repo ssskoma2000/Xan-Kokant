@@ -4,11 +4,12 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "npx prisma generate && next build",
     "start": "next start",
     "lint": "eslint",
     "build:menu-images": "tsx scripts/build-menu-images.ts",
-    "audit:menu-images": "tsx scripts/menu-image-audit.ts"
+    "audit:menu-images": "tsx scripts/menu-image-audit.ts",
+    "postinstall": "npx prisma generate"
   },
   "dependencies": {
     "@prisma/client": "^5.22.0",
