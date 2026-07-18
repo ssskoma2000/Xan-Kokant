@@ -1,0 +1,78 @@
+{
+  "Nav": {
+    "menu": "Menü",
+    "story": "Hikaye",
+    "gallery": "Galeri",
+    "reservation": "Rezervasyon",
+    "experience": "Deneyim"
+  },
+  "Hero": {
+    "title": "XAN KOKAND",
+    "subtitle": "Taşkent'in Kalbinde Michelin Yıldızlı Bir Lezzet Yolculuğu",
+    "book": "Masa Ayırt",
+    "scroll": "Keşfetmek İçin Aşağı Kaydırın",
+    "since": "2010'dan Beri"
+  },
+  "Experience": {
+    "badge": "Xan Kokand Deneyimi",
+    "title": "Neden Bizimle Yemek",
+    "cuisine": "Otantik Kokand Mutfağı",
+    "atmosphere": "Tarihi Atmosfer",
+    "hospitality": "Premium Misafirperverlik",
+    "family": "Aile Dostu",
+    "vip": "VIP Odalar",
+    "events": "Kurumsal Etkinlikler",
+    "wedding": "Düğün Salonu",
+    "music": "Geleneksel Müzik Geceleri"
+  },
+  "Menu": {
+    "title": "Lezzet Şaheserleri",
+    "badge": "İmza Seçkisi",
+    "all": "Tümü",
+    "qoqon": "Qo'qon oshxonasi",
+    "shashlik": "Shashliklar",
+    "salatlar": "Salatlar va Gazaklar",
+    "shorvalar": "Sho'rvalar va Garnirlar",
+    "desertlar": "Desertlar va Ichimliklar"
+  },
+  "Story": {
+    "title": "Mirasmız",
+    "badge": "Hikayemiz",
+    "badgeLabel": "Otantik Özbek",
+    "quote": "Sadece yemek servis etmiyoruz. Her tabakta tarih, sanat ve tutku sunuyoruz.",
+    "p1": "Located in the prestigious C1 district of Tashkent, Xan Kokand brings the rich, authentic flavors of the ancient Kokand Khanate to the modern era.",
+    "p2": "Our Michelin-level chefs use traditional techniques blended with contemporary culinary artistry to create an unforgettable dining experience. Every ingredient is carefully sourced, and every dish tells a story.",
+    "stat1": "Years Experience",
+    "stat2": "Authentic Taste",
+    "stat3": "Michelin Quality"
+  },
+  "Gallery": {
+    "title": "Galerimiz",
+    "badge": "Görsel Yolculuk"
+  },
+  "Testimonials": {
+    "title": "Misafir Deneyimleri",
+    "badge": "Misafirlerimiz Ne Diyor",
+    "verified": "Doğrulandı"
+  },
+  "Reservation": {
+    "title": "Deneyiminizi Ayırtın",
+    "badge": "Şimdi Ayırt",
+    "subtitle": "Unutulmaz bir lezzet yolculuğuna katılın",
+    "date": "Tarih",
+    "time": "Saat",
+    "guests": "Misafir",
+    "people": "Kişi",
+    "name": "Ad",
+    "phone": "Telefon",
+    "email": "E-posta (İsteğe Bağlı)",
+    "requests": "Özel İstekler",
+    "button": "Rezervasyonu Onayla",
+    "processing": "İşleniyor...",
+    "successTitle": "Talep Alındı",
+    "successText": "Resepsiyonistimiz rezervasyon detaylarınızı onaylamak için kısa süre içinde sizinle iletişime geçecektir.",
+    "newReservation": "Yeni Rezervasyon",
+    "error": "Bir hata oluştu. Lütfen daha sonra tekrar deneyin.",
+    "disclaimer": "Gizliliğinize saygı duyuyoruz. Bilgileriniz gizli tutulur."
+  }
+}

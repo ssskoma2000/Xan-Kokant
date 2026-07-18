@@ -1,0 +1,78 @@
+{
+  "Nav": {
+    "menu": "Меню",
+    "story": "История",
+    "gallery": "Галерея",
+    "reservation": "Бронь",
+    "experience": "Впечатления"
+  },
+  "Hero": {
+    "title": "XAN KOKAND",
+    "subtitle": "Кулинарное путешествие со звездой Мишлен в сердце Ташкента",
+    "book": "Забронировать",
+    "scroll": "Листайте вниз",
+    "since": "С 2010 года"
+  },
+  "Experience": {
+    "badge": "Впечатления Xan Kokand",
+    "title": "Почему Выбирают Нас",
+    "cuisine": "Аутентичная Кокандская Кухня",
+    "atmosphere": "Историческая Атмосфера",
+    "hospitality": "Премиум Гостеприимство",
+    "family": "Для Всей Семьи",
+    "vip": "VIP Комнаты",
+    "events": "Корпоративные Мероприятия",
+    "wedding": "Свадебный Зал",
+    "music": "Вечера Традиционной Музыки"
+  },
+  "Menu": {
+    "title": "Кулинарные шедевры",
+    "badge": "Фирменная Подборка",
+    "all": "Все",
+    "qoqon": "Qo'qon oshxonasi",
+    "shashlik": "Shashliklar",
+    "salatlar": "Salatlar va Gazaklar",
+    "shorvalar": "Sho'rvalar va Garnirlar",
+    "desertlar": "Desertlar va Ichimliklar"
+  },
+  "Story": {
+    "title": "Наше Наследие",
+    "badge": "Наша История",
+    "badgeLabel": "Аутентичный Узбекский",
+    "quote": "Мы не просто подаем еду. Мы подаем историю, искусство и страсть на каждой тарелке.",
+    "p1": "Located in the prestigious C1 district of Tashkent, Xan Kokand brings the rich, authentic flavors of the ancient Kokand Khanate to the modern era.",
+    "p2": "Our Michelin-level chefs use traditional techniques blended with contemporary culinary artistry to create an unforgettable dining experience. Every ingredient is carefully sourced, and every dish tells a story.",
+    "stat1": "Years Experience",
+    "stat2": "Authentic Taste",
+    "stat3": "Michelin Quality"
+  },
+  "Gallery": {
+    "title": "Наша Галерея",
+    "badge": "Визуальное Путешествие"
+  },
+  "Testimonials": {
+    "title": "Отзывы Гостей",
+    "badge": "Что Говорят Наши Гости",
+    "verified": "Подтверждено"
+  },
+  "Reservation": {
+    "title": "Забронировать",
+    "badge": "Забронировать Сейчас",
+    "subtitle": "Присоединяйтесь к незабываемому кулинарному путешествию",
+    "date": "Дата",
+    "time": "Время",
+    "guests": "Гости",
+    "people": "Чел.",
+    "name": "Имя",
+    "phone": "Телефон",
+    "email": "Email (Необязательно)",
+    "requests": "Особые Пожелания",
+    "button": "Подтвердить Бронь",
+    "processing": "Обработка...",
+    "successTitle": "Запрос Получен",
+    "successText": "Наш консьерж свяжется с вами в ближайшее время для подтверждения брони.",
+    "newReservation": "Сделать Другую Бронь",
+    "error": "Произошла ошибка. Пожалуйста, попробуйте позже.",
+    "disclaimer": "Мы уважаем вашу конфиденциальность. Ваша информация хранится в тайне."
+  }
+}

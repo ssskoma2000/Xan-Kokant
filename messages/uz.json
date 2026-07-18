@@ -1,0 +1,78 @@
+{
+  "Nav": {
+    "menu": "Menyu",
+    "story": "Tarix",
+    "gallery": "Galereya",
+    "reservation": "Band qilish",
+    "experience": "Tajriba"
+  },
+  "Hero": {
+    "title": "XAN KOKAND",
+    "subtitle": "Toshkent qalbida Mishel yulduzli pazandachilik sayohati",
+    "book": "Joy band qilish",
+    "scroll": "Kashf etish uchun pastga",
+    "since": "2010 yildan"
+  },
+  "Experience": {
+    "badge": "Xan Kokand Tajribasi",
+    "title": "Nega Aynan Biz",
+    "cuisine": "Haqiqiy Qo'qon Oshxonasi",
+    "atmosphere": "Tarixiy Atmosfera",
+    "hospitality": "Premium Mehmonnavozlik",
+    "family": "Oilaviy Joy",
+    "vip": "VIP Xonalar",
+    "events": "Korporativ Tadbirlar",
+    "wedding": "To'y Zali",
+    "music": "An'anaviy Musiqa Kechalari"
+  },
+  "Menu": {
+    "title": "Pazandachilik durdonalari",
+    "badge": "Imzo Taomlar",
+    "all": "Barchasi",
+    "qoqon": "Qo'qon oshxonasi",
+    "shashlik": "Shashliklar",
+    "salatlar": "Salatlar va Gazaklar",
+    "shorvalar": "Sho'rvalar va Garnirlar",
+    "desertlar": "Desertlar va Ichimliklar"
+  },
+  "Story": {
+    "title": "Bizning Meros",
+    "badge": "Bizning Hikoya",
+    "badgeLabel": "Haqiqiy Uzbek",
+    "quote": "Biz shunchaki ovqat tortmaymiz. Biz har bir idishda tarix, san'at va ehtirosni tortiq qilamiz.",
+    "p1": "Located in the prestigious C1 district of Tashkent, Xan Kokand brings the rich, authentic flavors of the ancient Kokand Khanate to the modern era.",
+    "p2": "Our Michelin-level chefs use traditional techniques blended with contemporary culinary artistry to create an unforgettable dining experience. Every ingredient is carefully sourced, and every dish tells a story.",
+    "stat1": "Years Experience",
+    "stat2": "Authentic Taste",
+    "stat3": "Michelin Quality"
+  },
+  "Gallery": {
+    "title": "Bizning Galereya",
+    "badge": "Vizual Sayohat"
+  },
+  "Testimonials": {
+    "title": "Mehmon Tajribalari",
+    "badge": "Mehmonlarimiz Nima Deydi",
+    "verified": "Tasdiqlangan"
+  },
+  "Reservation": {
+    "title": "Joy Band Qilish",
+    "badge": "Hozir Band Qiling",
+    "subtitle": "Unutilmas pazandachilik sayohatiga qo'shiling",
+    "date": "Sana",
+    "time": "Vaqt",
+    "guests": "Mehmonlar",
+    "people": "Kishi",
+    "name": "Ism",
+    "phone": "Telefon",
+    "email": "Email (Optional)",
+    "requests": "Maxsus So'rovlar",
+    "button": "Tasdiqlash",
+    "processing": "Processing...",
+    "successTitle": "So'rovingiz Qabul Qilindi",
+    "successText": "Konsyerjimiz band qilish tafsilotlarini tasdiqlash uchun tez orada siz bilan bog'lanadi.",
+    "newReservation": "Boshqa Band Qilish",
+    "error": "Xatolik yuz berdi. Iltimos keyinroq urinib ko'ring.",
+    "disclaimer": "Biz sizning maxfiyligingizni hurmat qilamiz. Ma'lumotlaringiz maxfiy saqlanadi."
+  }
+}

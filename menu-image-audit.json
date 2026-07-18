@@ -1,0 +1,244 @@
+{
+  "scannedFrom": "/home/koma/Desktop/restaran/public/ovqatlar",
+  "totalSourceImages": 76,
+  "totalMenuItems": 18,
+  "missingMenuItemIds": [],
+  "menuItems": [
+    {
+      "id": "shurpa",
+      "name": "Sho'rva",
+      "category": "Qo'qon oshxonasi",
+      "imageTarget": "/images/menu/shurpa.webp",
+      "candidateSources": [
+        "/home/koma/Desktop/restaran/public/ovqatlar/shorva (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/shorva (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/shorva2 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/shorva2 (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/shorva3 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/shorva3 (copy 2).jpeg"
+      ]
+    },
+    {
+      "id": "somsa",
+      "name": "Somsa",
+      "category": "Qo'qon oshxonasi",
+      "imageTarget": "/images/menu/somsa.webp",
+      "candidateSources": [
+        "/home/koma/Desktop/restaran/public/ovqatlar/somsa (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/somsa (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/somsa2 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/somsa2 (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/somsa3 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/somsa3 (copy 2).jpeg"
+      ]
+    },
+    {
+      "id": "manti",
+      "name": "Manti",
+      "category": "Qo'qon oshxonasi",
+      "imageTarget": "/images/menu/manti.webp",
+      "candidateSources": [
+        "/home/koma/Desktop/restaran/public/ovqatlar/manti (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/manti (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/manti2 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/manti2 (copy 2).jpeg"
+      ]
+    },
+    {
+      "id": "qozon-kabob",
+      "name": "Qozon kabob",
+      "category": "Qo'qon oshxonasi",
+      "imageTarget": "/images/menu/qozon-kabob.webp",
+      "candidateSources": [
+        "/home/koma/Desktop/restaran/public/ovqatlar/qkabob3 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/qkabob3 (copy 2).jpeg"
+      ]
+    },
+    {
+      "id": "qoqoncha-palov",
+      "name": "Qo'qoncha palov",
+      "category": "Qo'qon oshxonasi",
+      "imageTarget": "/images/menu/qoqoncha-palov.webp",
+      "candidateSources": [
+        "/home/koma/Desktop/restaran/public/ovqatlar/qoqoncha osh 3 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/qoqoncha osh2 (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/qoqoncha palov (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/qoqoncha palov (copy 2).jpeg"
+      ]
+    },
+    {
+      "id": "barra-shashlik",
+      "name": "Barra go'shti shashlik",
+      "category": "Shashliklar",
+      "imageTarget": "/images/menu/barra-shashlik.webp",
+      "candidateSources": [
+        "/home/koma/Desktop/restaran/public/ovqatlar/shashlik qoy (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/shashlik qoy2 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/shashlik qoy3 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/shashlik qoy3 (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/shashlik qoy4 (copy 1) (copy 1).jpeg"
+      ]
+    },
+    {
+      "id": "mol-shashlik",
+      "name": "Mol go'shti shashlik",
+      "category": "Shashliklar",
+      "imageTarget": "/images/menu/mol-shashlik.webp",
+      "candidateSources": [
+        "/home/koma/Desktop/restaran/public/ovqatlar/mol shashlik (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/mol shashlik2 (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/mol shashlik3 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/molshashlik4 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/molshashlik4 (copy 2).jpeg"
+      ]
+    },
+    {
+      "id": "qiyma-shashlik",
+      "name": "Qiymali shashlik",
+      "category": "Shashliklar",
+      "imageTarget": "/images/menu/qiyma-shashlik.webp",
+      "candidateSources": [
+        "/home/koma/Desktop/restaran/public/ovqatlar/qiyma (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/qiyma (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/qiyma2 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/qiyma2 (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/qiyma4 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/qiyma4 (copy 2).jpeg"
+      ]
+    },
+    {
+      "id": "tovuq-shashlik",
+      "name": "Tovuq shashlik",
+      "category": "Shashliklar",
+      "imageTarget": "/images/menu/tovuq-shashlik.webp",
+      "candidateSources": [
+        "/home/koma/Desktop/restaran/public/ovqatlar/tovuqli (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/tovuqli (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/tovuqli2 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/tovuqli2 (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/tovuqli3 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/tovuqli3 (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Ассорти фруктовое (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Ассорти фруктовое (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Ассорти фруктовое2 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Ассорти фруктовое2 (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Ассорти фруктовое3 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Ассорти фруктовое3 (copy 2).jpeg"
+      ]
+    },
+    {
+      "id": "yevroqacha-salat",
+      "name": "Yevropacha salat",
+      "category": "Salatlar va Gazaklar",
+      "imageTarget": "/images/menu/yevroqacha-salat.webp",
+      "candidateSources": [
+        "/home/koma/Desktop/restaran/public/ovqatlar/bahor salat (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/bahor salat (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/bahor salat 3 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/bahor salat2 (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/salat (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/salat (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/salat2 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/salat2 (copy 2).jpeg"
+      ]
+    },
+    {
+      "id": "bahor-salati",
+      "name": "Bahor salati",
+      "category": "Salatlar va Gazaklar",
+      "imageTarget": "/images/menu/bahor-salati.webp",
+      "candidateSources": [
+        "/home/koma/Desktop/restaran/public/ovqatlar/bahor salat (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/bahor salat (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/bahor salat 3 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/bahor salat2 (copy 2).jpeg"
+      ]
+    },
+    {
+      "id": "issiq-gazaklar",
+      "name": "Issiq gazaklar",
+      "category": "Salatlar va Gazaklar",
+      "imageTarget": "/images/menu/issiq-gazaklar.webp",
+      "candidateSources": [
+        "/home/koma/Desktop/restaran/public/ovqatlar/Горячие закуски (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Горячие закуски (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Горячие закуски2 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Горячие закуски2 (copy 2).jpeg"
+      ]
+    },
+    {
+      "id": "chuchvara",
+      "name": "Chuchvara",
+      "category": "Sho'rvalar va Garnirlar",
+      "imageTarget": "/images/menu/chuchvara.webp",
+      "candidateSources": [
+        "/home/koma/Desktop/restaran/public/ovqatlar/manti (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/manti (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/manti2 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/manti2 (copy 2).jpeg"
+      ]
+    },
+    {
+      "id": "fransuzcha-kartoshka",
+      "name": "Fransuzcha kartoshka",
+      "category": "Sho'rvalar va Garnirlar",
+      "imageTarget": "/images/menu/fransuzcha-kartoshka.webp",
+      "candidateSources": [
+        "/home/koma/Desktop/restaran/public/ovqatlar/asosoysi osh (copy 1).jpeg"
+      ]
+    },
+    {
+      "id": "qaynatilgan-guruch",
+      "name": "Qaynatilgan guruch",
+      "category": "Sho'rvalar va Garnirlar",
+      "imageTarget": "/images/menu/qaynatilgan-guruch.webp",
+      "candidateSources": [
+        "/home/koma/Desktop/restaran/public/ovqatlar/asosoysi osh (copy 1).jpeg"
+      ]
+    },
+    {
+      "id": "meva-assortisi",
+      "name": "Meva assortisi",
+      "category": "Desertlar va Ichimliklar",
+      "imageTarget": "/images/menu/meva-assortisi.webp",
+      "candidateSources": [
+        "/home/koma/Desktop/restaran/public/ovqatlar/Ассорти фруктовое (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Ассорти фруктовое (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Ассорти фруктовое2 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Ассорти фруктовое2 (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Ассорти фруктовое3 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Ассорти фруктовое3 (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Чай в ассортименте (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Чай в ассортименте (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Чай в ассортименте2 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Чай в ассортименте2 (copy 2).jpeg"
+      ]
+    },
+    {
+      "id": "qoqon-patir",
+      "name": "Qo'qon patiri",
+      "category": "Desertlar va Ichimliklar",
+      "imageTarget": "/images/menu/qoqon-patir.webp",
+      "candidateSources": [
+        "/home/koma/Desktop/restaran/public/ovqatlar/Коканд патир (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Коканд патир (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Коканд патир2 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Коканд патир2 (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Коканд патир3 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Коканд патир3 (copy 2).jpeg"
+      ]
+    },
+    {
+      "id": "choy",
+      "name": "Choy",
+      "category": "Desertlar va Ichimliklar",
+      "imageTarget": "/images/menu/choy.webp",
+      "candidateSources": [
+        "/home/koma/Desktop/restaran/public/ovqatlar/Чай в ассортименте (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Чай в ассортименте (copy 2).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Чай в ассортименте2 (copy 1) (copy 1).jpeg",
+        "/home/koma/Desktop/restaran/public/ovqatlar/Чай в ассортименте2 (copy 2).jpeg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "Nav": {
+    "menu": "Menu",
+    "story": "Histoire",
+    "gallery": "Galerie",
+    "reservation": "Réservation",
+    "experience": "Expérience"
+  },
+  "Hero": {
+    "title": "XAN KOKAND",
+    "subtitle": "Un Voyage Culinaire Étoilé au Cœur de Tachkent",
+    "book": "Réserver une Table",
+    "scroll": "Découvrir en défilant",
+    "since": "Depuis 2010"
+  },
+  "Experience": {
+    "badge": "L'Expérience Xan Kokand",
+    "title": "Pourquoi Dîner Chez Nous",
+    "cuisine": "Cuisine Authentique de Kokand",
+    "atmosphere": "Atmosphère Historique",
+    "hospitality": "Hospitalité Premium",
+    "family": "Ambiance Familiale",
+    "vip": "Salons VIP",
+    "events": "Événements d'Entreprise",
+    "wedding": "Salle de Mariage",
+    "music": "Soirées de Musique Traditionnelle"
+  },
+  "Menu": {
+    "title": "Chefs-d'Œuvre Culinaires",
+    "badge": "Sélection Signature",
+    "all": "Tout",
+    "qoqon": "Qo'qon oshxonasi",
+    "shashlik": "Shashliklar",
+    "salatlar": "Salatlar va Gazaklar",
+    "shorvalar": "Sho'rvalar va Garnirlar",
+    "desertlar": "Desertlar va Ichimliklar"
+  },
+  "Story": {
+    "title": "Notre Héritage",
+    "badge": "Notre Histoire",
+    "badgeLabel": "Authentique Ouzbek",
+    "quote": "Nous ne servons pas seulement de la nourriture. Nous servons l'histoire, l'art et la passion dans chaque assiette.",
+    "p1": "Situé dans le prestigieux quartier C1 de Tachkent, Xan Kokand apporte les saveurs riches et authentiques de l'ancien khanat de Kokand à l'ère moderne.",
+    "p2": "Nos chefs de niveau Michelin utilisent des techniques traditionnelles mélangées à l'art culinaire contemporain pour créer une expérience gastronomique inoubliable.",
+    "stat1": "Années d'Expérience",
+    "stat2": "Goût Authentique",
+    "stat3": "Qualité Michelin"
+  },
+  "Gallery": {
+    "title": "Notre Galerie",
+    "badge": "Voyage Visuel"
+  },
+  "Testimonials": {
+    "title": "Expériences des Convives",
+    "badge": "Ce Que Disent Nos Hôtes",
+    "verified": "Vérifié"
+  },
+  "Reservation": {
+    "title": "Réservez Votre Expérience",
+    "badge": "Réserver Maintenant",
+    "subtitle": "Rejoignez-nous pour un voyage culinaire inoubliable",
+    "date": "Date",
+    "time": "Heure",
+    "guests": "Convives",
+    "people": "Personnes",
+    "name": "Nom",
+    "phone": "Téléphone",
+    "email": "Email (Optionnel)",
+    "requests": "Demandes Spéciales",
+    "button": "Confirmer la Réservation",
+    "processing": "Traitement...",
+    "successTitle": "Demande Reçue",
+    "successText": "Notre concierge vous contactera sous peu pour confirmer les détails de votre réservation.",
+    "newReservation": "Faire une Autre Réservation",
+    "error": "Une erreur est survenue. Veuillez réessayer plus tard.",
+    "disclaimer": "Nous respectons votre vie privée. Vos informations restent confidentielles."
+  }
+}

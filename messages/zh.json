@@ -1,0 +1,78 @@
+{
+  "Nav": {
+    "menu": "菜单",
+    "story": "故事",
+    "gallery": "画廊",
+    "reservation": "预订",
+    "experience": "体验"
+  },
+  "Hero": {
+    "title": "XAN KOKAND",
+    "subtitle": "塔什干中心的米其林星级美食之旅",
+    "book": "预订餐位",
+    "scroll": "向下滑动探索",
+    "since": "自2010年"
+  },
+  "Experience": {
+    "badge": "Xan Kokand 体验",
+    "title": "为何选择我们",
+    "cuisine": "正宗浩罕美食",
+    "atmosphere": "历史氛围",
+    "hospitality": "尊贵服务",
+    "family": "适合家庭",
+    "vip": "VIP包间",
+    "events": "企业活动",
+    "wedding": "婚宴厅",
+    "music": "传统音乐之夜"
+  },
+  "Menu": {
+    "title": "烹饪杰作",
+    "badge": "招牌精选",
+    "all": "全部",
+    "qoqon": "Qo'qon oshxonasi",
+    "shashlik": "Shashliklar",
+    "salatlar": "Salatlar va Gazaklar",
+    "shorvalar": "Sho'rvalar va Garnirlar",
+    "desertlar": "Desertlar va Ichimliklar"
+  },
+  "Story": {
+    "title": "我们的传承",
+    "badge": "我们的故事",
+    "badgeLabel": "正宗乌兹别克",
+    "quote": "我们不仅仅提供美食。我们在每一道菜中呈现历史、艺术和热情。",
+    "p1": "Xan Kokand 位于塔什干著名的 C1 区，将古老的浩罕汗国丰富正宗的风味带入现代。",
+    "p2": "我们的米其林级别厨师将传统技艺与现代烹饪艺术相融合，为您打造难忘的用餐体验。",
+    "stat1": "年经验",
+    "stat2": "正宗口味",
+    "stat3": "米其林品质"
+  },
+  "Gallery": {
+    "title": "我们的画廊",
+    "badge": "视觉之旅"
+  },
+  "Testimonials": {
+    "title": "宾客体验",
+    "badge": "宾客评价",
+    "verified": "已验证"
+  },
+  "Reservation": {
+    "title": "预订您的体验",
+    "badge": "立即预订",
+    "subtitle": "加入我们，体验难忘的美食之旅",
+    "date": "日期",
+    "time": "时间",
+    "guests": "人数",
+    "people": "位",
+    "name": "姓名",
+    "phone": "电话",
+    "email": "邮箱（可选）",
+    "requests": "特殊要求",
+    "button": "确认预订",
+    "processing": "处理中...",
+    "successTitle": "请求已收到",
+    "successText": "我们的礼宾人员将尽快与您联系确认预订详情。",
+    "newReservation": "再次预订",
+    "error": "发生错误。请稍后再试。",
+    "disclaimer": "我们尊重您的隐私。您的信息将被保密。"
+  }
+}

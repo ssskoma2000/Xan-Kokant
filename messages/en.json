@@ -1,0 +1,78 @@
+{
+  "Nav": {
+    "menu": "Menu",
+    "story": "Story",
+    "gallery": "Gallery",
+    "reservation": "Reservation",
+    "experience": "Experience"
+  },
+  "Hero": {
+    "title": "XAN KOKAND",
+    "subtitle": "A Michelin-Star Culinary Journey in the Heart of Tashkent",
+    "book": "Book a Table",
+    "scroll": "Scroll to discover",
+    "since": "Since 2010"
+  },
+  "Experience": {
+    "badge": "The Xan Kokand Experience",
+    "title": "Why Dine With Us",
+    "cuisine": "Authentic Kokand Cuisine",
+    "atmosphere": "Historic Atmosphere",
+    "hospitality": "Premium Hospitality",
+    "family": "Family Friendly",
+    "vip": "VIP Rooms",
+    "events": "Corporate Events",
+    "wedding": "Wedding Hall",
+    "music": "Traditional Music Nights"
+  },
+  "Menu": {
+    "title": "Culinary Masterpieces",
+    "badge": "Signature Selection",
+    "all": "All",
+    "qoqon": "Qo'qon oshxonasi",
+    "shashlik": "Shashliklar",
+    "salatlar": "Salatlar va Gazaklar",
+    "shorvalar": "Sho'rvalar va Garnirlar",
+    "desertlar": "Desertlar va Ichimliklar"
+  },
+  "Story": {
+    "title": "Our Heritage",
+    "badge": "Our Story",
+    "badgeLabel": "Authentic Uzbek",
+    "quote": "We don't just serve food. We serve history, art, and passion on every plate.",
+    "p1": "Located in the prestigious C1 district of Tashkent, Xan Kokand brings the rich, authentic flavors of the ancient Kokand Khanate to the modern era.",
+    "p2": "Our Michelin-level chefs use traditional techniques blended with contemporary culinary artistry to create an unforgettable dining experience. Every ingredient is carefully sourced, and every dish tells a story.",
+    "stat1": "Years Experience",
+    "stat2": "Authentic Taste",
+    "stat3": "Michelin Quality"
+  },
+  "Gallery": {
+    "title": "Our Gallery",
+    "badge": "Visual Journey"
+  },
+  "Testimonials": {
+    "title": "Guest Experiences",
+    "badge": "What Our Guests Say",
+    "verified": "Verified"
+  },
+  "Reservation": {
+    "title": "Reserve Your Experience",
+    "badge": "Book Now",
+    "subtitle": "Join us for an unforgettable culinary journey",
+    "date": "Date",
+    "time": "Time",
+    "guests": "Guests",
+    "people": "People",
+    "name": "Name",
+    "phone": "Phone",
+    "email": "Email (Optional)",
+    "requests": "Special Requests",
+    "button": "Confirm Reservation",
+    "processing": "Processing...",
+    "successTitle": "Reservation Request Sent",
+    "successText": "Our concierge will contact you shortly to confirm your reservation details. We look forward to welcoming you.",
+    "newReservation": "Make Another Reservation",
+    "error": "An error occurred. Please try again later.",
+    "disclaimer": "We respect your privacy. Your information is kept confidential."
+  }
+}
